@@ -16,16 +16,14 @@ mantenimiento={
 }
 
 def mostrar_menu():
-    while True:
-        print("===============MENÚ PRINCIPAL===============")
-        print("1.-Unidades por área")
-        print("2.-Búsqueda de equipos por rango de precio")
-        print("3.-Actualizar precio de equipo")
-        print("4.-Agregar equipo")
-        print("5.-Eliminar equipo")
-        print("6.-Salir")
-        print("============================================")
-        break
+    print("===============MENÚ PRINCIPAL===============")
+    print("1.-Unidades por área")
+    print("2.-Búsqueda de equipos por rango de precio")
+    print("3.-Actualizar precio de equipo")
+    print("4.-Agregar equipo")
+    print("5.-Eliminar equipo")
+    print("6.-Salir")
+    print("============================================")
 
 
 while True:
@@ -34,6 +32,34 @@ while True:
     except ValueError:
         print("Error, debe ser un numero entre 1 y 6.")
         break    
+
+def validar_nombre(nombre):
+    if nombre != "":
+        return True
+    
+def validar_area(area):
+    if area != "":
+        return True
+
+def validar_marca(marca):
+    if marca != "":
+        return True
+    
+def validar_clasificacion(clasificacion):
+    if clasificacion == "basico" or clasificacion == "intermedio" or clasificacion == "avanzado":
+        return True
+    else:
+        return False
+
+def validar_calibracion(calibracion):
+    if calibracion == "s":
+        return True
+    else:
+        if calibracion == "o":
+            return False
+
+
+
 
 def mostrar_menu():
     while True:
@@ -52,5 +78,6 @@ def mostrar_menu():
                 break
         except ValueError:
             print("Error debe ser un numero entre 1 y 6.")
-    print("Programa finalizado.")   
+    print("Programa finalizado.") 
+    print("gracias por usar el sistema")  
     
