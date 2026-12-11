@@ -16,14 +16,16 @@ mantenimiento={
 }
 
 def mostrar_menu():
-    print("==============MENÚ PRINCIPAL==============")
-    print("1.-Unidades por área")
-    print("2.-Búsqueda de equipos por rango de precio")
-    print("3.-Actualizar precio de equipo")
-    print("4.-Agregar equipo")
-    print("5.-Eliminar equipo")
-    print("6.-Salir")
-    print("===========================================")
+    while True:
+        print("===============MENÚ PRINCIPAL===============")
+        print("1.-Unidades por área")
+        print("2.-Búsqueda de equipos por rango de precio")
+        print("3.-Actualizar precio de equipo")
+        print("4.-Agregar equipo")
+        print("5.-Eliminar equipo")
+        print("6.-Salir")
+        print("============================================")
+        break
 
 
 while True:
@@ -35,5 +37,20 @@ while True:
 
 def mostrar_menu():
     while True:
-        if opcion == 1:
-            print("")
+        try:
+            if opcion == 1:
+                print("Unidades por área.")
+            elif opcion == 2:
+                print("equipo por rango de precio.")
+            elif opcion == 3:
+                print("Actualizacion realizada con exito.")
+            elif opcion == 4:
+                print("Equipo agregado.")
+            elif opcion == 5:
+                print("Equipo eliminado.")
+            else:
+                break
+        except ValueError:
+            print("Error debe ser un numero entre 1 y 6.")
+    print("Programa finalizado.")   
+    
